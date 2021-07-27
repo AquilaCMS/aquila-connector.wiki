@@ -1,1 +1,12 @@
-Welcome to the aquila-connector wiki!
+# How to use the connector
+
+1. Install aquila-connector :
+
+`npm i aquila-connector`
+
+
+2. Let's code : Just get a specific page
+
+`import { getPageStatic } from 'aquila-connector/api/static';`
+
+`const staticPage = getPageStatic("my_slug", "fr");`
