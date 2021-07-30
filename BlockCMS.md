@@ -9,6 +9,7 @@ getBlockCMS(code, lang)
 > - `code - (string)` : blockcms's code
 > - `lang - (string)` : current language (`"fr"` is the default value)
 
+
 <details>
 <summary>Example/summary>
 
