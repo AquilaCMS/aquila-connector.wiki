@@ -1,7 +1,23 @@
 _/src/api/breadcrumb/index.js_
 
+# Functions
 
-# Get the current breadcrumb
+## Get the current breadcrumb
 
-**getBreadcrumb**  (url)
-* `url- (string)` : current url
+```js
+getBreadcrumb(url)
+```
+
+> - `url- (string)` : current url
+
+
+<details>
+<summary>Example</summary>
+
+```js
+import { getBreadcrumb } from 'aquila-connector/api/getBreadcrumb';
+const BlockCMS = getBreadcrumb(currentURL);
+```
+
+</details>
+
