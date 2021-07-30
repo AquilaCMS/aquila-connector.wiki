@@ -2,7 +2,7 @@ _/src/api/category/index.js_
 
 # Functions
 
-## Get the current breadcrumb
+## Get a list of categories
 
 ```js
 getCategories(lang, postBody)
@@ -22,4 +22,23 @@ const allCategories = getCategories('fr', postBody );
 ```
 
 </details>
+
+
+## Get a category
+
+```js
+getCategory(lang, postBody)
+```
+
+> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `postBody` - `any` : request body overload
+
+
+## Retrieves the products of a category
+
+```js
+getCategoryProducts()
+```
+
+TODO
 
