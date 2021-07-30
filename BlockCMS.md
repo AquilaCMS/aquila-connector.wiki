@@ -14,7 +14,7 @@ getBlockCMS(code, lang)
 <summary>Example</summary>
 
 ```js
-import { getBlockCMS} from 'aquila-connector/api/blockcms';
+import { getBlockCMS } from 'aquila-connector/api/blockcms';
 const BlockCMS = getBlockCMS("my_slug", "fr");
 ```
 
