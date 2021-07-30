@@ -7,6 +7,7 @@
 
 2. Let's code : Just get a specific page
 
-`import { getPageStatic } from 'aquila-connector/api/static';`
-
-`const staticPage = getPageStatic("my_slug", "fr");`
+```js
+import { getPageStatic } from 'aquila-connector/api/static';
+const staticPage = getPageStatic("my_slug", "fr");
+```
