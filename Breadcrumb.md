@@ -16,7 +16,7 @@ getBreadcrumb(url)
 
 ```js
 import { getBreadcrumb } from 'aquila-connector/api/getBreadcrumb';
-const BlockCMS = getBreadcrumb(currentURL);
+const breadcrumb = getBreadcrumb(currentURL);
 ```
 
 </details>
