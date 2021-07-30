@@ -9,6 +9,16 @@ getBlockCMS(code, lang)
 > - `code - (string)` : blockcms's code
 > - `lang - (string)` : current language (`"fr"` is the default value)
 
+<details>
+<summary>Example/summary>
+
+```js
+import { getPageStatic } from 'aquila-connector/api/static';
+const staticPage = getPageStatic("my_slug", "fr");
+```
+
+</details>
+
 
 ## Get a list of blockcms
 
