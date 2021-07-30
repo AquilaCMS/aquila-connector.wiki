@@ -1,8 +1,24 @@
 _/src/api/blog/index.js_
 
 
-# Get a list of blog's posts
+# Functions
 
-**getBlogList** (lang)
+## Get a list of blog's posts
 
-* `lang - (string)` : current language ("fr" is the default value)
+```js
+getBlogList(lang)
+```
+
+> - `lang - (string)` : current language (`"fr"` is the default value)
+
+
+<details>
+<summary>Example</summary>
+
+```js
+import { getBlogList } from 'aquila-connector/api/blog';
+const allPosts = getBlogList("fr");
+```
+
+</details>
+
