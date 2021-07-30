@@ -35,7 +35,7 @@ getBlocksCMS(codes, lang, postBody)
 <summary>Example</summary>
 
 ```js
-import { getBlocksCMS } from 'aquila-connector/api/getBlocksCMS';
+import { getBlocksCMS } from 'aquila-connector/api/blockcms';
 const postBody = {TODO};
 const allBlockCMS = getBlocksCMS("code", "fr", postBody);
 ```
