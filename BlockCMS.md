@@ -14,8 +14,8 @@ getBlockCMS(code, lang)
 <summary>Example</summary>
 
 ```js
-import { getPageStatic } from 'aquila-connector/api/static';
-const staticPage = getPageStatic("my_slug", "fr");
+import { getBlockCMS} from 'aquila-connector/api/blockcms';
+const BlockCMS = getBlockCMS("my_slug", "fr");
 ```
 
 </details>
