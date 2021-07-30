@@ -11,7 +11,7 @@ getBlockCMS(code, lang)
 
 
 <details>
-<summary>Example/summary>
+<summary>Example</summary>
 
 ```js
 import { getPageStatic } from 'aquila-connector/api/static';
