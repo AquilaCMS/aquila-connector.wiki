@@ -15,7 +15,7 @@ getBlockCMS(code, lang)
 
 ```js
 import { getBlockCMS } from 'aquila-connector/api/blockcms';
-const BlockCMS = getBlockCMS("my_slug", "fr");
+const oneBlockCMS = getBlockCMS("my_slug", "fr");
 ```
 
 </details>
@@ -30,3 +30,14 @@ getBlocksCMS(codes, lang, postBody)
 > - `code` - `array[string]` : Array of blockcms's code
 > - `lang` - `string` : current language (`"fr"` is the default value)
 > - `postBody` - `any` : in the case where we want to recover the CMS blocks other than by the codes
+
+<details>
+<summary>Example</summary>
+
+```js
+import { getBlocksCMS } from 'aquila-connector/api/getBlocksCMS';
+const postBody = {TODO};
+const allBlockCMS = getBlocksCMS("code", "fr", postBody);
+```
+
+</details>
