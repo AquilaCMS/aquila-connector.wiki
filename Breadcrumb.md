@@ -15,7 +15,7 @@ getBreadcrumb(url)
 <summary>Example</summary>
 
 ```js
-import { getBreadcrumb } from 'aquila-connector/api/getBreadcrumb';
+import { getBreadcrumb } from 'aquila-connector/api/breadcrumb';
 const breadcrumb = getBreadcrumb(currentURL);
 ```
 
