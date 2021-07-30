@@ -55,7 +55,7 @@ setCartAddresses(cartId, addresses)
 > - `addresses - (any)` : Object containing the billing and delivery address
 
 
-## Turns a basket into an order
+## Convert a cart into an order
 
 ```js
 cartToOrder(cartId, lang)
