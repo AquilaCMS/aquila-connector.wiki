@@ -45,6 +45,18 @@ deleteItem(cartId, itemID)
 > - `itemID - (id)` : Product ID in cart
 
 
+
+## Updates the quantity of a product in the cart
+
+```js
+updateQtyItem(cartId, itemId, quantity)
+```
+
+> - `cartId - (id)` : ID of cart
+> - `itemId- (id)` : Product ID in cart
+> - `quantity - (int)` : Quantity of product to apply
+
+
 ## Assign user addresses to cart
 
 ```js
