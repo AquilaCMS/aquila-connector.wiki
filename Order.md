@@ -1,0 +1,43 @@
+_/src/api/order/index.js_
+
+# Functions
+
+## Get list of commands for a user
+
+```js
+getOrders(lang)
+```
+
+> - `lang` - `string` : current language (`"fr"` is the default value)
+
+
+<details>
+<summary>Example</summary>
+
+```js
+import { getOrders } from 'aquila-connector/api/order';
+const orders = await getOrders();
+```
+
+</details>
+
+
+
+## Retrieves the data of an order
+
+```js
+getOrderById(orderId, lang)
+```
+
+> - `orderId` - `string` : id of order
+> - `lang` - `string` : current language (`"fr"` is the default value)
+
+
+## Download the invoice / credit note of an order
+
+```js
+downloadBillOrder(billId)
+```
+
+> - `billId` - `string` : Invoice / credit note ID
+
