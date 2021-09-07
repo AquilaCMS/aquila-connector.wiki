@@ -22,3 +22,24 @@ auth('email@user.com', 'user_password');
 
 </details>
 
+
+## Resets a user's password (forgot password)
+
+```js
+sendMailResetPassword(email, lang)
+```
+
+> - `email` - `string` : Email of user
+> - `lang` - `string` : current language (`"fr"` is the default value)
+
+
+<details>
+<summary>Example</summary>
+
+```js
+import { sendMailResetPassword } from 'aquila-connector/api/login';
+sendMailResetPassword('email@user.com');
+```
+
+</details>
+
