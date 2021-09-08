@@ -18,7 +18,7 @@ getComponent(tag, nsCode, lang)
 
 ```js
 import { getComponent } from 'aquila-connector/api/component';
-const currentComponent = getComponent('ns-gallery', 'code_gallery', 'fr');
+const currentComponent = await getComponent('ns-gallery', 'code_gallery', 'fr');
 ```
 
 </details>
