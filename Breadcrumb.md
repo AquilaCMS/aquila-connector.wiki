@@ -16,7 +16,7 @@ getBreadcrumb(url)
 
 ```js
 import { getBreadcrumb } from 'aquila-connector/api/breadcrumb';
-const breadcrumb = getBreadcrumb(currentURL);
+const breadcrumb = await getBreadcrumb(currentURL);
 ```
 
 </details>
