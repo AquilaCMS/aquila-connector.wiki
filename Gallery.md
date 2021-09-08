@@ -16,7 +16,7 @@ getItemsGallery(code)
 
 ```js
 import { getItemsGallery } from 'aquila-connector/api/gallery';
-const gallerie = getItemsGallery('gallery_code');
+const gallerie = await getItemsGallery('gallery_code');
 ```
 
 </details>
