@@ -18,7 +18,7 @@ setContact(mode, formData)
 ```js
 import { setContact } from 'aquila-connector/api/contact';
 const formData = {TODO};
-setContact('store+send', formData);
+await setContact('store+send', formData);
 ```
 
 </details>
