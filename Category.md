@@ -18,7 +18,7 @@ getCategories(lang, postBody)
 ```js
 import { getCategories } from 'aquila-connector/api/category';
 const postBody = {TODO};
-const allCategories = getCategories('fr', postBody );
+const allCategories = await getCategories('fr', postBody );
 ```
 
 </details>
