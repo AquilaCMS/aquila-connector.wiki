@@ -17,7 +17,7 @@ getBlogList(lang)
 
 ```js
 import { getBlogList } from 'aquila-connector/api/blog';
-const allPosts = getBlogList("fr");
+const allPosts = await getBlogList("fr");
 ```
 
 </details>
