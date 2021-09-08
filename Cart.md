@@ -17,7 +17,7 @@ getCart(cartId, lang)
 
 ```js
 import { getCart } from 'aquila-connector/api/cart';
-const cart = getCart("123abc456", "fr");
+const cart = await getCart("123abc456", "fr");
 ```
 
 </details>
