@@ -17,7 +17,7 @@ auth(username, password)
 
 ```js
 import { auth } from 'aquila-connector/api/login';
-auth('email@user.com', 'user_password');
+await auth('email@user.com', 'user_password');
 ```
 
 </details>
@@ -38,7 +38,7 @@ sendMailResetPassword(email, lang)
 
 ```js
 import { sendMailResetPassword } from 'aquila-connector/api/login';
-sendMailResetPassword('email@user.com');
+await sendMailResetPassword('email@user.com');
 ```
 
 </details>
