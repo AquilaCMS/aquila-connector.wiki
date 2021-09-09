@@ -1,3 +1,6 @@
+_/src/api/blockcms/index.js_
+
+
 # Functions
 
 ## Get a specific blockcms
