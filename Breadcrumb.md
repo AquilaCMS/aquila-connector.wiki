@@ -8,7 +8,7 @@ _/src/api/breadcrumb/index.js_
 getBreadcrumb(url)
 ```
 
-> - `url- (string)` : current url
+> - `url` - `string` : current url
 
 
 <details>
