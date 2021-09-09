@@ -9,7 +9,7 @@ getCart(cartId, lang)
 ```
 
 > - `cartId` - `string` : id of the cart
-> - `lang` - `string` : current language ("fr" is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 <details>
@@ -74,5 +74,5 @@ cartToOrder(cartId, lang)
 ```
 
 > - `cartId` - `id` : ID of cart
-> - `lang` - `string` : current language ("fr" is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
