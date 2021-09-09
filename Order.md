@@ -8,7 +8,7 @@ _/src/api/order/index.js_
 getOrders(lang)
 ```
 
-> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 <details>
@@ -30,7 +30,7 @@ getOrderById(orderId, lang)
 ```
 
 > - `orderId` - `string` : id of order
-> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 ## Download the invoice / credit note of an order
@@ -41,3 +41,12 @@ downloadBillOrder(billId)
 
 > - `billId` - `string` : Invoice / credit note ID
 
+
+
+## Request cancellation of an order
+
+```js
+askCancelOrder(orderId)
+```
+
+> - `orderId` - `string` : Order ID
