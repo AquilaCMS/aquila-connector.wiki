@@ -9,7 +9,7 @@ getMenu(categoryCode, lang)
 ```
 
 > - `categoryCode` - `string` : Code of category
-> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 <details>
