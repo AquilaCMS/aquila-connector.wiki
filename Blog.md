@@ -9,7 +9,7 @@ _/src/api/blog/index.js_
 getBlogList(lang)
 ```
 
-> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 <details>
