@@ -8,8 +8,8 @@ _/src/lib/utils.js_
 deepMergeObjects(target, source)
 ```
 
-> - `target` - `any` : target object
-> - `source` - `any` : object to merge with target
+> - `target` - `string` : target object
+> - `source` - `string` : object to merge with target
 
 
 
@@ -19,5 +19,5 @@ deepMergeObjects(target, source)
 simplifyPath(path)
 ```
 
-> - `path` - `any` : URL
+> - `path` - `string` : URL
 
