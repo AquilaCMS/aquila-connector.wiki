@@ -10,7 +10,7 @@ getComponent(tag, nsCode, lang)
 
 > - `tag` - `string` : tag => ns-[...]
 > - `nsCode` - `string` : component's code
-> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 <details>
