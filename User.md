@@ -11,4 +11,15 @@ getUser(userID)
 > - `slug` - `string` : User ID
 
 
+## Updates a user's data
+
+```js
+SetUser(user)
+```
+
+> - `user` - `any` : Object containing the data
+
+
+
+
 
