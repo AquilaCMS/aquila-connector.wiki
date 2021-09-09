@@ -9,5 +9,5 @@
 
 ```js
 import { getPageStatic } from 'aquila-connector/api/static';
-const staticPage = getPageStatic("my_slug", "fr");
+const staticPage = await getPageStatic("my_slug", "fr");
 ```
