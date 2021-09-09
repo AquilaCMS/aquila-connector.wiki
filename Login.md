@@ -30,7 +30,7 @@ sendMailResetPassword(email, lang)
 ```
 
 > - `email` - `string` : Email of user
-> - `lang` - `string` : current language (`"fr"` is the default value)
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
 <details>
