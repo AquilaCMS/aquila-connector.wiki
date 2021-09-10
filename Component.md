@@ -8,7 +8,7 @@ _/src/api/component/index.js_
 getComponent(tag, nsCode, lang)
 ```
 
-> - `tag` - `string` : tag => ns-[...]
+> - `tag` - `string` : tag => ns-[gallery|slider]
 > - `nsCode` - `string` : component's code
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
