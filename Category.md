@@ -17,7 +17,7 @@ getCategories(lang, postBody)
 
 ```js
 import { getCategories } from 'aquila-connector/api/category';
-const postBody = {TODO};
+const postBody = { PostBody: { filter: { [`translation.fr.slug`]: { $in: ['code1', 'code2'] } }, limit: 9999 } };
 const allCategories = await getCategories('fr', postBody );
 ```
 
