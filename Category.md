@@ -37,8 +37,31 @@ getCategory(lang, postBody)
 ## Retrieves the products of a category
 
 ```js
-getCategoryProducts()
+getCategoryProducts(slug, id, lang, postBody)
 ```
 
-TODO
+> - `slug` - `string` : Category slug
+> - `id` - `string` : Category ID
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `postBody` - `any` : request body overload
 
+<details>
+<summary>Examples</summary>
+
+```js
+import { getCategoryProducts } from 'aquila-connector/api/category';
+const categories = await getCategoryProducts('category_slug');
+```
+
+```js
+import { getCategoryProducts } from 'aquila-connector/api/category';
+const categories = await getCategoryProducts('', 'category_id');
+```
+
+```js
+import { getCategoryProducts } from 'aquila-connector/api/category';
+const postBody = PostBody: {filter: {$and: [{ "$or": [{"price.ati.normal":{"$gte":0,"$lte":20}}, {"price.ati.special":{"$gte":0,"$lte":20}}]}]}, limit: 15};
+const categories = await getCategoryProducts('', 'category_id', 'fr', postBody);
+```
+
+</details>
