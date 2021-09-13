@@ -8,7 +8,7 @@ _/src/api/gallery/index.js_
 getItemsGallery(code)
 ```
 
-> - `code` - `string` :Code of the gallery
+> - `code` - `string` : Code of the gallery
 
 
 <details>
