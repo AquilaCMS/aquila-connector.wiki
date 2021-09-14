@@ -43,3 +43,18 @@ await sendMailResetPassword('email@user.com');
 
 </details>
 
+## Logout a user
+
+```js
+logout()
+```
+
+<details>
+<summary>Example</summary>
+
+```js
+import { logout } from 'aquila-connector/api/login';
+await logout();
+```
+
+</details>
