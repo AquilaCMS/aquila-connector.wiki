@@ -17,7 +17,10 @@ auth(username, password)
 
 ```js
 import { auth } from 'aquila-connector/api/login';
-await auth('email@user.com', 'user_password');
+import axios from 'aquila-connector/lib/AxiosInstance';
+
+const res = await auth('email@user.com', 'user_password');
+axios.defaults.headers.common['Authorization'] = res.data; // Set JWT
 ```
 
 </details>
