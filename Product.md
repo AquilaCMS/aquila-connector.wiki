@@ -8,8 +8,8 @@ _/src/api/product/index.js_
 getProduct(lang)
 ```
 
-> - `type` - `string` : « slug » | « code »
-> - `value` - `string` : slug or code value
+> - `postBody` - `any?` : request body overload - _Optionnal_
+> - `preview` - `string?` : Preview ID - _Optionnal_
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
@@ -26,9 +26,10 @@ getProductById(id, lang)
 ## Get a list of products
 
 ```js
-getProducts(filter, lang)
+getProducts(withFilters, postBody, lang)
 ```
 
-> - `filter` - `any` : TODO
+> - `withFilters` - `boolean?` : true for return filters data (`false` is the default value) - _Optionnal_
+> - `postBody` - `any?` : request body overload - _Optionnal_
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
