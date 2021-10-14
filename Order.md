@@ -5,10 +5,11 @@ _/src/api/order/index.js_
 ## Get list of commands for a user
 
 ```js
-getOrders(lang)
+getOrders(lang, postBody)
 ```
 
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `postBody` - `any` : request body overload
 
 
 <details>
