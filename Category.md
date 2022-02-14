@@ -33,6 +33,16 @@ getCategory(lang, postBody)
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 > - `postBody` - `any` : request body overload - _Optionnal_
 
+```js
+import { getCategory } from 'aquila-connector/api/category';
+const postbody = {
+                    lang,
+                    PostBody: {
+                        filter: { code: attributes.value }
+                    }
+const category = await getCategory(lang, postbody);
+```
+
 
 ## Retrieves the products of a category
 
