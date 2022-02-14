@@ -12,6 +12,17 @@ getComponent(tag, nsCode, lang)
 > - `nsCode` - `string` : component's code
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
+Avaiable tag name list 
+
+> - ns-accordion       
+> - ns-block-slider    
+> - ns-blog-articles   
+> - ns-contact         
+> - ns-gallery         
+> - ns-newsletter      
+> - ns-product-card    
+> - ns-product-card-list
+> - ns-slider          
 
 <details>
 <summary>Example</summary>
