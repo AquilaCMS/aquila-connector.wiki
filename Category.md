@@ -9,7 +9,7 @@ getCategories(lang, postBody)
 ```
 
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
-> - `postBody` - `any` : request body overload
+> - `postBody` - `any` : request body overload - _Optionnal_
 
 
 <details>
