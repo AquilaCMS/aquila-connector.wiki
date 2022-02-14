@@ -45,7 +45,7 @@ const postbody = {
                     }
 const category = await getCategory(lang, postbody);
 ```
-
+</details>
 
 ## Retrieves the products of a category
 
