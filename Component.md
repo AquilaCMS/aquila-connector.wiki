@@ -12,6 +12,16 @@ getComponent(tag, nsCode, lang)
 > - `nsCode` - `string` : component's code
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
+<details>
+<summary>Example</summary>
+
+```js
+import { getComponent } from 'aquila-connector/api/component';
+const currentComponent = await getComponent('ns-gallery', 'code_gallery', 'fr');
+```
+
+</details>
+
 ### Avaiable tag name list 
 
 > - ns-accordion       
@@ -24,13 +34,4 @@ getComponent(tag, nsCode, lang)
 > - ns-product-card-list
 > - ns-slider          
 
-<details>
-<summary>Example</summary>
-
-```js
-import { getComponent } from 'aquila-connector/api/component';
-const currentComponent = await getComponent('ns-gallery', 'code_gallery', 'fr');
-```
-
-</details>
 
