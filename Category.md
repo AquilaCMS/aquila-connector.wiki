@@ -33,6 +33,9 @@ getCategory(lang, postBody)
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 > - `postBody` - `any` : request body overload - _Optionnal_
 
+<details>
+<summary>Example</summary>
+
 ```js
 import { getCategory } from 'aquila-connector/api/category';
 const postbody = {
