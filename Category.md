@@ -42,7 +42,7 @@ const postbody = {
                     lang,
                     PostBody: {
                         filter: { code: attributes.value }
-                    }
+                    };
 const category = await getCategory(lang, postbody);
 ```
 </details>
