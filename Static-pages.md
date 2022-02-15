@@ -5,11 +5,12 @@ _/src/api/static/index.js_
 ## Get datas from a static page
 
 ```js
-getPageStatic(slug, lang)
+getPageStatic(slug, previewId, lang)
 ```
 
 > - `slug` - `string` : page slug
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `previewId` - `string` : Preview ID
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 <details>
 <summary>Example</summary>
