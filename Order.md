@@ -9,7 +9,7 @@ getOrders(lang, postBody)
 ```
 
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
-> - `postBody` - `any` : request body overload
+> - `postBody` - `any` : request body overload  - _Optional_
 
 
 <details>
@@ -18,6 +18,10 @@ getOrders(lang, postBody)
 ```js
 import { getOrders } from 'aquila-connector/api/order';
 const orders = await getOrders();
+```
+```js
+import { getOrders } from 'aquila-connector/api/order';
+const orders = await getOrders(lang, { PostBody: { page: selectPage, limit: 15 } });
 ```
 
 </details>
