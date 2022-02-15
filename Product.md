@@ -5,7 +5,7 @@ _/src/api/product/index.js_
 ## Get product's data
 
 ```js
-getProduct(lang)
+getProduct(postBody, preview, lang)
 ```
 
 > - `postBody` - `any?` : request body overload - _Optional_
@@ -30,6 +30,6 @@ getProducts(withFilters, postBody, lang)
 ```
 
 > - `withFilters` - `boolean?` : true for return filters data (`false` is the default value) - _Optional_
-> - `postBody` - `any?` : request body overload - _Optionnal_
+> - `postBody` - `any?` : request body overload - _Optional_
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
