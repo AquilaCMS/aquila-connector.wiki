@@ -10,7 +10,7 @@ getBlockCMS(code, lang)
 ```
 
 > - `code` - `string` : blockcms's code
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 
 <details>
@@ -31,7 +31,7 @@ getBlocksCMS(codes, lang, postBody)
 ```
 
 > - `codes` - `array[string]` : Array of blockcms's code
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 > - `postBody` - `any` : in the case where we want to recover the CMS blocks other than by the codes
 
 <details>
