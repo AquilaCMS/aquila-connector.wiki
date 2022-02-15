@@ -38,12 +38,8 @@ getCategory(lang, postBody)
 
 ```js
 import { getCategory } from 'aquila-connector/api/category';
-const postbody = {
-                    lang,
-                    PostBody: {
-                        filter: { code: attributes.value }
-                    };
-const category = await getCategory(lang, postbody);
+const postbody = { lang, PostBody: { filter: { code: attributes.value }};
+const category = await getCategory('fr', postbody);
 ```
 </details>
 
