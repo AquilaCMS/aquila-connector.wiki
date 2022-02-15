@@ -11,7 +11,7 @@ getPaymentMethods(lang)
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
 
-## Deferred payment
+## Make payment
 
 ```js
 makePayment(orderNumber, paymentCode, returnURL, lang)
