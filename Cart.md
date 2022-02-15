@@ -9,7 +9,7 @@ getCart(cartId, lang)
 ```
 
 > - `cartId` - `string` : id of the cart
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 
 <details>
@@ -34,6 +34,14 @@ addToCart(cartId, product, qty, selections)
 > - `qty` - `int` : Quantity of product to apply
 > - `selections` - `any` : Only for "bundle" type products, contains the products that compose the bundle
 
+<details>
+<summary>Example</summary>
+
+```js
+import { addToCart } from 'aquila-connector/api/cart';
+const newCart = await addToCart(cartId, product, qty, selections);
+```
+</details>
 
 ## Remove a product from the cart
 
@@ -44,6 +52,14 @@ deleteItem(cartId, itemID)
 > - `cartId` - `id` : ID of cart
 > - `itemID` - `id` : Product ID in cart
 
+<details>
+<summary>Example</summary>
+
+```js
+import { deleteItem } from 'aquila-connector/api/cart';
+const newCart = await deleteItem(cartId, itemId);
+```
+</details>
 
 
 ## Updates the quantity of a product in the cart
@@ -56,6 +72,14 @@ updateQtyItem(cartId, itemId, quantity)
 > - `itemId`- `id` : Product ID in cart
 > - `quantity` - `int` : Quantity of product to apply
 
+<details>
+<summary>Example</summary>
+
+```js
+import { updateQtyItem } from 'aquila-connector/api/cart';
+const newCart = await updateQtyItem(cartId, itemId, quantity);
+```
+</details>
 
 ## Assign user addresses to cart
 
@@ -66,6 +90,14 @@ setCartAddresses(cartId, addresses)
 > - `cartId` - `id` : ID of cart
 > - `addresses` - `any` : Object containing the billing and delivery address
 
+<details>
+<summary>Example</summary>
+
+```js
+import { setCartAddresses } from 'aquila-connector/api/cart';
+const newCart = await setCartAddresses(cartId, adresses);
+```
+</details>
 
 ## Convert a cart into an order
 
@@ -74,5 +106,13 @@ cartToOrder(cartId, lang)
 ```
 
 > - `cartId` - `id` : ID of cart
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
+<details>
+<summary>Example</summary>
+
+```js
+import { cartToOrder } from 'aquila-connector/api/cart';
+const order = await cartToOrder(cartId, 'fr');
+```
+</details>
