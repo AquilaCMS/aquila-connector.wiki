@@ -33,6 +33,14 @@ getOrderById(orderId, lang)
 > - `orderId` - `string` : id of order
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
+<details>
+<summary>Example</summary>
+
+```js
+import { getOrderById } from '@aquilacms/aquila-connector/api/order';
+const data = await getOrderById(orderId, lang);
+```
+</details>
 
 ## Download the invoice / credit note of an order
 
