@@ -55,9 +55,7 @@ downloadBillOrder(billId)
 
 ```js
 import { downloadbillOrder } from '@aquilacms/aquila-connector/api/order';
-const downloadBill = async (bill) => {
-       const res = await downloadbillOrder(bill.billId);
-}
+const res = await downloadbillOrder(bill.billId);
 ```
 </details>
 
@@ -68,3 +66,12 @@ askCancelOrder(orderId)
 ```
 
 > - `orderId` - `string` : Order ID
+
+<details>
+<summary>Example</summary>
+
+```js
+import { askCancelOrder} from '@aquilacms/aquila-connector/api/order';
+const res = await askCancelOrder(order._id);
+```
+</details>
