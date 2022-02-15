@@ -8,5 +8,5 @@ _/src/api/site/index.js_
 getSiteInfo(lang)
 ```
 
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
