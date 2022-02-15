@@ -8,8 +8,8 @@ _/src/api/category/index.js_
 getCategories(lang, postBody)
 ```
 
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
-> - `postBody` - `any` : request body overload - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
+> - `postBody` - `any` : request body overload - _Optional_
 
 
 <details>
@@ -30,8 +30,8 @@ const categories = await getCategories('fr', postBody );
 getCategory(lang, postBody)
 ```
 
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
-> - `postBody` - `any` : request body overload - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
+> - `postBody` - `any` : request body overload - _Optional_
 
 <details>
 <summary>Example</summary>
@@ -55,7 +55,7 @@ getCategoryProducts(slug, id, lang, postBody)
 
 > - `slug` - `string` : Category slug
 > - `id` - `string` : Category ID
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 > - `postBody` - `any` : request body overload
 
 <details>
