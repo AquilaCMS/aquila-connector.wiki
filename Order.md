@@ -8,7 +8,7 @@ _/src/api/order/index.js_
 getOrders(lang, postBody)
 ```
 
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 > - `postBody` - `any` : request body overload
 
 
@@ -31,7 +31,7 @@ getOrderById(orderId, lang)
 ```
 
 > - `orderId` - `string` : id of order
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 
 ## Download the invoice / credit note of an order
