@@ -42,7 +42,7 @@ getOrderById(orderId, lang)
 
 ```js
 import { getOrderById } from '@aquilacms/aquila-connector/api/order';
-const data = await getOrderById(orderId, lang);
+const data = await getOrderById(orderId, 'fr');
 ```
 </details>
 
@@ -59,7 +59,7 @@ downloadBillOrder(billId)
 
 ```js
 import { downloadbillOrder } from '@aquilacms/aquila-connector/api/order';
-const res = await downloadbillOrder(bill.billId);
+const res = await downloadbillOrder(billId);
 ```
 </details>
 
@@ -76,6 +76,6 @@ askCancelOrder(orderId)
 
 ```js
 import { askCancelOrder} from '@aquilacms/aquila-connector/api/order';
-const res = await askCancelOrder(order._id);
+const res = await askCancelOrder(orderId);
 ```
 </details>
