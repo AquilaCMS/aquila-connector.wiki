@@ -18,7 +18,6 @@ getPageStatic(slug, previewId, lang)
 ```js
 import { getPageStatic } from '@aquilacms/aquila-connector/api/static';
 const staticPage = await getPageStatic('home', 'previewId', 'fr');
-   
 ```
 
 </details>
