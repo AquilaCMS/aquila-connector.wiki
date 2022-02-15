@@ -8,9 +8,9 @@ _/src/api/product/index.js_
 getProduct(lang)
 ```
 
-> - `postBody` - `any?` : request body overload - _Optionnal_
+> - `postBody` - `any?` : request body overload - _Optional_
 > - `preview` - `string?` : Preview ID - _Optionnal_
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 
 ## Get product's datas by ID
@@ -20,7 +20,7 @@ getProductById(id, lang)
 ```
 
 > - `id` - `string` : Product ID
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 
 ## Get a list of products
@@ -29,7 +29,7 @@ getProductById(id, lang)
 getProducts(withFilters, postBody, lang)
 ```
 
-> - `withFilters` - `boolean?` : true for return filters data (`false` is the default value) - _Optionnal_
+> - `withFilters` - `boolean?` : true for return filters data (`false` is the default value) - _Optional_
 > - `postBody` - `any?` : request body overload - _Optionnal_
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
