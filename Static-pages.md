@@ -17,12 +17,8 @@ getPageStatic(slug, previewId, lang)
 
 ```js
 import { getPageStatic } from '@aquilacms/aquila-connector/api/static';
-let staticPage = {};
-    try {
-        staticPage = await getPageStatic('home', query.preview, 'fr');
-    } catch (err) {
-        return { notFound: true };
-    }
+const staticPage = await getPageStatic('home', 'previewId', 'fr');
+   
 ```
 
 </details>
