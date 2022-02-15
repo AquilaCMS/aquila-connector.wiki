@@ -10,10 +10,13 @@ getPaymentMethods(lang)
 
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
+<details>
+<summary>Example</summary>
 ```js
 import { getPaymentMethods } from '@aquilacms/aquila-connector/api/payment';
 const data = await getPaymentMethods(lang);
 ```
+</details>
 
 ## Make payment
 
@@ -26,3 +29,10 @@ makePayment(orderNumber, paymentCode, returnURL, lang)
 > - `returnURL` - `string` : Return URL
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
 
+<details>
+<summary>Example</summary>
+```js
+import { getPaymentMethods } from '@aquilacms/aquila-connector/api/payment';
+const data = await getPaymentMethods(lang);
+```
+</details>
