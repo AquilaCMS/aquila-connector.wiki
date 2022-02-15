@@ -12,6 +12,7 @@ getPaymentMethods(lang)
 
 <details>
 <summary>Example</summary>
+
 ```js
 import { getPaymentMethods } from '@aquilacms/aquila-connector/api/payment';
 const data = await getPaymentMethods(lang);
@@ -31,6 +32,7 @@ makePayment(orderNumber, paymentCode, returnURL, lang)
 
 <details>
 <summary>Example</summary>
+
 ```js
 import { makePayment } from '@aquilacms/aquila-connector/api/payment';
 const returnURL = `/${defaultLanguage === lang ? '' : `${lang}/`}checkout/confirmation`;
