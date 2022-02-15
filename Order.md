@@ -50,7 +50,16 @@ downloadBillOrder(billId)
 
 > - `billId` - `string` : Invoice / credit note ID
 
+<details>
+<summary>Example</summary>
 
+```js
+import { downloadbillOrder } from '@aquilacms/aquila-connector/api/order';
+const downloadBill = async (bill) => {
+       const res = await downloadbillOrder(bill.billId);
+}
+```
+</details>
 
 ## Request cancellation of an order
 
