@@ -8,7 +8,7 @@ _/src/api/payment/index.js_
 getPaymentMethods(lang)
 ```
 
-> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
 <details>
 <summary>Example</summary>
