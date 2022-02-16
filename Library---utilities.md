@@ -21,3 +21,21 @@ simplifyPath(path)
 
 > - `path` - `string` : URL
 
+## Set a JSON Web Token with Axios
+
+```js
+setTokenAxios(cookies)
+```
+
+> - `cookies` - `string` : Request from headers coockie
+
+<details>
+<summary>Example</summary>
+
+```js
+import { setTokenAxios } from '@aquilacms/aquila-connector/lib/utils';
+const Token = setTokenAxios(cookies);
+```
+
+</details>
+
