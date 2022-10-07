@@ -23,7 +23,7 @@ user = await getUser('userId');
 ## Updates a user's data
 
 ```js
-SetUser(user)
+setUser(user)
 ```
 > - `user` - `any` : Object containing the data
 
@@ -39,7 +39,7 @@ user = await setUser(data);
 ## Updates a user's addresses
 
 ```js
-SetAddressesUser(userId, billingAddress, deliveryAddress, addresses)
+setAddressesUser(userId, billingAddress, deliveryAddress, addresses)
 ```
 
 > - `userId` - `string` : User ID
