@@ -27,8 +27,8 @@ setNewsletter(email, name, optin)
 ```
 
 > - `email` - `string` : Email of user
-> - `name` - `string` : newsletter's segmentation (name) - _Optional_
-> - `optin` - `boolean` : subscription boolean  - _Optional_
+> - `name` - `string?` : Newsletter's segmentation (`"DefaultNewsletter"` is the default value) - _Optional_
+> - `optin` - `boolean` : Subscription boolean
 
 <details>
 <summary>Example</summary>
