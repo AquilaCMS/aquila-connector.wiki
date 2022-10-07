@@ -5,11 +5,12 @@ _/src/api/menu/index.js_
 ## Get menu from a category code
 
 ```js
-getMenu(categoryCode, lang)
+getMenu(categoryCode, lang, levels)
 ```
 
 > - `categoryCode` - `string` : Code of category
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optionnal_
+> - `levels` - `int?` : Number of recursion levels - _Optionnal_
 
 
 <details>
