@@ -33,3 +33,19 @@ getProducts(withFilters, postBody, lang)
 > - `postBody` - `any?` : request body overload - _Optional_
 > - `lang` - `string?` : current language (`"fr"` is the default value) - _Optional_
 
+
+## Download free virtual product
+
+```js
+downloadFreeVirtualProduct(productId)
+```
+
+> - `productId` - `string` : Product ID
+
+## Download virtual product
+
+```js
+downloadVirtualProduct(itemId)
+```
+
+> - `itemId` - `string` : Product ID in items order list
